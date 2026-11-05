@@ -4063,9 +4063,8 @@ margin-bottom:5rem;
 
 
 .audio-player.is-playing .audio-player__cover {
-  opacity: .29;
+  opacity: .7;
 }
-
 
 
 .audio-player.is-playing .audio-player__cover img {
